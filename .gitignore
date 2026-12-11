@@ -1,0 +1,17 @@
+tests.bin
+/odinfill
+/tests/compat/godriver/godriver
+/tests/compat/odinfill/odinfill
+/tests/compat/l4work/
+/tests/compat/fuzz/fuzzwork/
+/tests/compat/crash/crashwork/
+/tests/compat/crash/writer
+/tests/compat/crash/verify
+/tests/compat/conc/concwork/
+/tests/compat/conc/conc
+/tests/compat/failpoint/failpoint
+/tests/compat/failpoint/failpointwork/
+/tests/compat/bench/benchwork/
+/tests/compat/bench/obench/obench
+/obolt.so
+/tests/compat/ffi/l5ffiwork/

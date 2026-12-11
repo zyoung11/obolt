@@ -1,0 +1,8 @@
+{"ops":[
+ {"kind":"fill","index":0,"count":300,"name":""},
+ {"kind":"mk","index":0,"count":0,"name":"alpha"},
+ {"kind":"mk","index":0,"count":0,"name":"beta"},
+ {"kind":"del","index":5,"count":0,"name":""},
+ {"kind":"del","index":100,"count":0,"name":""},
+ {"kind":"rm","index":0,"count":0,"name":"beta"}
+]}
